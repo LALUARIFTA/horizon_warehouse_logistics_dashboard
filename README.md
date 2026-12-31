@@ -1,6 +1,8 @@
 # Horizon — Warehouse & Logistics Dashboard Template
 
-![Horizon Warehouse Logistics Dashboard preview](assets/img/preview.png)
+**[Open the Horizon demo](https://laluarifta.github.io/horizon_warehouse_logistics_dashboard/)** or [jump to active shipments](https://laluarifta.github.io/horizon_warehouse_logistics_dashboard/#/active-shipments) to explore the sample deliveries.
+
+[![Horizon Warehouse Logistics Dashboard preview](assets/img/preview.png)](https://laluarifta.github.io/horizon_warehouse_logistics_dashboard/)
 
 ## ✨ Features
 
