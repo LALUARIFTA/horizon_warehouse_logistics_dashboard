@@ -1,6 +1,6 @@
 # Horizon — Warehouse & Logistics Dashboard Template
 
-Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA) · [Portofolio](https://porto.laluarif.site/)
 
 **[Open the Horizon demo](https://laluarifta.github.io/horizon_warehouse_logistics_dashboard/)** or [jump to active shipments](https://laluarifta.github.io/horizon_warehouse_logistics_dashboard/#/active-shipments) to explore the sample deliveries.
 
